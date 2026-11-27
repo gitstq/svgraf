@@ -1,0 +1,55 @@
+{
+  "type": "state",
+  "title": "订单状态机",
+  "theme": "solarized",
+  "width": 1200,
+  "height": 720,
+  "data": {
+    "states": [
+      {
+        "id": "draft",
+        "label": "草稿",
+        "initial": true
+      },
+      {
+        "id": "paid",
+        "label": "已支付"
+      },
+      {
+        "id": "shipped",
+        "label": "已发货"
+      },
+      {
+        "id": "done",
+        "label": "已完成",
+        "final": true
+      },
+      {
+        "id": "cancelled",
+        "label": "已取消"
+      }
+    ],
+    "transitions": [
+      {
+        "from": "draft",
+        "to": "paid",
+        "label": "支付"
+      },
+      {
+        "from": "paid",
+        "to": "shipped",
+        "label": "发货"
+      },
+      {
+        "from": "shipped",
+        "to": "done",
+        "label": "签收"
+      },
+      {
+        "from": "draft",
+        "to": "cancelled",
+        "label": "取消"
+      }
+    ]
+  }
+}

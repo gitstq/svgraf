@@ -1,0 +1,45 @@
+{
+  "type": "mindmap",
+  "title": "知识地图",
+  "theme": "neon",
+  "width": 1200,
+  "height": 820,
+  "data": {
+    "nodes": [
+      {
+        "id": "core",
+        "label": "学习"
+      },
+      {
+        "id": "read",
+        "label": "阅读",
+        "parent": "core"
+      },
+      {
+        "id": "practice",
+        "label": "实践",
+        "parent": "core"
+      },
+      {
+        "id": "share",
+        "label": "分享",
+        "parent": "core"
+      },
+      {
+        "id": "note",
+        "label": "笔记",
+        "parent": "read"
+      },
+      {
+        "id": "project",
+        "label": "项目",
+        "parent": "practice"
+      },
+      {
+        "id": "blog",
+        "label": "博客",
+        "parent": "share"
+      }
+    ]
+  }
+}

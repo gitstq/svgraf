@@ -1,0 +1,40 @@
+{
+  "type": "org",
+  "title": "组织架构",
+  "theme": "pastel",
+  "width": 1200,
+  "height": 760,
+  "data": {
+    "nodes": [
+      {
+        "id": "ceo",
+        "label": "CEO"
+      },
+      {
+        "id": "cto",
+        "label": "CTO",
+        "parent": "ceo"
+      },
+      {
+        "id": "cfo",
+        "label": "CFO",
+        "parent": "ceo"
+      },
+      {
+        "id": "eng",
+        "label": "工程部",
+        "parent": "cto"
+      },
+      {
+        "id": "qa",
+        "label": "质量部",
+        "parent": "cto"
+      },
+      {
+        "id": "fin",
+        "label": "财务部",
+        "parent": "cfo"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "type": "quadrant",
+  "title": "功能优先级",
+  "theme": "light",
+  "width": 1200,
+  "height": 760,
+  "data": {
+    "quadrants": {
+      "topLeft": "高价值 · 低成本",
+      "topRight": "高价值 · 高成本",
+      "bottomLeft": "低价值 · 低成本",
+      "bottomRight": "低价值 · 高成本"
+    },
+    "points": [
+      {
+        "label": "搜索优化",
+        "x": 2,
+        "y": 9
+      },
+      {
+        "label": "离线模式",
+        "x": 7,
+        "y": 8
+      },
+      {
+        "label": "主题切换",
+        "x": 2,
+        "y": 4
+      },
+      {
+        "label": "AI 助手",
+        "x": 9,
+        "y": 6
+      },
+      {
+        "label": "日志上报",
+        "x": 4,
+        "y": 2
+      }
+    ]
+  }
+}

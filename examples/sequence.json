@@ -1,0 +1,54 @@
+{
+  "type": "sequence",
+  "title": "登录时序",
+  "theme": "light",
+  "width": 1200,
+  "height": 720,
+  "data": {
+    "actors": [
+      {
+        "id": "user",
+        "label": "用户"
+      },
+      {
+        "id": "web",
+        "label": "前端"
+      },
+      {
+        "id": "api",
+        "label": "网关"
+      },
+      {
+        "id": "db",
+        "label": "数据库"
+      }
+    ],
+    "messages": [
+      {
+        "from": "user",
+        "to": "web",
+        "label": "输入凭据"
+      },
+      {
+        "from": "web",
+        "to": "api",
+        "label": "POST /login"
+      },
+      {
+        "from": "api",
+        "to": "db",
+        "label": "查询用户"
+      },
+      {
+        "from": "db",
+        "to": "api",
+        "label": "返回记录"
+      },
+      {
+        "from": "api",
+        "to": "web",
+        "label": "JWT Token"
+      }
+    ]
+  }
+}

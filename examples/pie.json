@@ -1,0 +1,27 @@
+{
+  "type": "pie",
+  "title": "流量来源",
+  "theme": "pastel",
+  "width": 1200,
+  "height": 720,
+  "data": {
+    "items": [
+      {
+        "label": "自然搜索",
+        "value": 42
+      },
+      {
+        "label": "直接访问",
+        "value": 28
+      },
+      {
+        "label": "社交媒体",
+        "value": 18
+      },
+      {
+        "label": "外部引荐",
+        "value": 12
+      }
+    ]
+  }
+}

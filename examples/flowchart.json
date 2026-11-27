@@ -1,0 +1,47 @@
+{
+  "type": "flowchart",
+  "title": "发布流水线",
+  "theme": "light",
+  "width": 1200,
+  "height": 720,
+  "data": {
+    "nodes": [
+      {
+        "id": "a",
+        "label": "提交代码",
+        "shape": "round"
+      },
+      {
+        "id": "b",
+        "label": "自动构建",
+        "shape": "rect"
+      },
+      {
+        "id": "c",
+        "label": "单元测试",
+        "shape": "diamond"
+      },
+      {
+        "id": "d",
+        "label": "部署生产",
+        "shape": "round",
+        "highlight": true
+      }
+    ],
+    "edges": [
+      {
+        "from": "a",
+        "to": "b"
+      },
+      {
+        "from": "b",
+        "to": "c"
+      },
+      {
+        "from": "c",
+        "to": "d",
+        "label": "通过"
+      }
+    ]
+  }
+}
