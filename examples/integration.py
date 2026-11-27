@@ -14,6 +14,9 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
+# Allow running this file directly from a source checkout without installing.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from svgraf import ChartSpec, export, render, theme_names
 from svgraf.templates import SAMPLES
 
