@@ -126,7 +126,7 @@ svg = render(spec)          # 回傳完整 SVG 字串
 export(spec, "chart.html")  # 直接寫檔
 ```
 
-`render()` 會先驗證規格，遇到問題會擲出附帶確切路徑的 `ValueError`。
+`render()` 會先驗證規格，遇到問題會擲出附帶確切路徑的 `ValueError`。完整可執行範例見 [`examples/integration.py`](examples/integration.py)，它會批次驗證、渲染並輸出全部 14 種圖表。
 
 ### 規格結構
 

@@ -126,7 +126,7 @@ svg = render(spec)          # a complete SVG document as a string
 export(spec, "chart.html")  # write a file directly
 ```
 
-`render()` validates the spec first and raises a `ValueError` with the exact path on failure.
+`render()` validates the spec first and raises a `ValueError` with the exact path on failure. A complete runnable example lives in [`examples/integration.py`](examples/integration.py) — it validates, renders and exports all 14 chart types in one pass.
 
 ### Spec structure
 
